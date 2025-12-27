@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Relatórios de Viagens - TopBus</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c83f6",
+                        "primary-dark": "#2563eb",
+                        "background-light": "#f8f9fc",
+                        "background-dark": "#101722",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e293b",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "subtle": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+                        "card": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white pb-20">
+<header class="sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between transition-colors duration-200">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white tracking-tight">Relatórios de Viagens</h1>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">filter_list</span>
+</button>
+</header>
+<div class="px-4 py-4 w-full max-w-lg mx-auto">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 group-focus-within:text-primary transition-colors" style="font-size: 20px;">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-3 border-none rounded-xl bg-white dark:bg-surface-dark text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/50 shadow-subtle transition-all" placeholder="Buscar motorista, ônibus ou placa..." type="text"/>
+</div>
+</div>
+<div class="w-full overflow-x-auto pb-4 px-4 scrollbar-hide">
+<div class="flex gap-3 w-max">
+<button class="px-4 py-2 rounded-full bg-primary text-white text-sm font-medium shadow-sm transition-transform active:scale-95">
+                Todos
+            </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors active:scale-95">
+                Hoje
+            </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors active:scale-95">
+                Ontem
+            </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors active:scale-95">
+                Esta Semana
+            </button>
+</div>
+</div>
+<main class="flex-1 px-4 space-y-6 max-w-lg mx-auto w-full">
+<div>
+<div class="flex items-center justify-between mb-3 px-1">
+<h3 class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Hoje, 24 Out</h3>
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-md font-medium">4 Viagens</span>
+</div>
+<div class="space-y-3">
+<article class="bg-surface-light dark:bg-surface-dark rounded-xl p-4 shadow-subtle border border-slate-100 dark:border-slate-800 hover:shadow-card transition-shadow cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-cover bg-center ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of a male bus driver smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJGEvP9msWB_owahF-_wlsUGnSXjJJ33OJxgP_wUVKUmqNbiLUPD4sDI1ZTaHIaJXKuGlx0aG59lzZ3LMaph5kSVfLIET3eGXNHmVwyzMi9wJwQO2XiWBiQaQhcZXH0KQGY_QhEjO1AEtF1sJJF9ZcpIwQHrckysdw3XuJcHgUyc9-pNWsegc2ZWctO-dFFP3nmS_yQxfN2Us-orm3NDYTZ1SOHCPhgaYedGeD9EgaP2qnC4f2Kjo2L41WrQJojTf_AehA9ta2sns');"></div>
+<div class="absolute -bottom-1 -right-1 bg-green-500 w-3 h-3 rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div>
+<h4 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Carlos Silva</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-slate-400 text-[16px]">id_card</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">ID: 8492</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-lg font-bold text-primary">14:30</span>
+<span class="text-xs text-slate-400">Chegada</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mb-3 text-sm text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/50 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">location_on</span>
+<span class="font-medium truncate">Terminal Central - Plataforma 4</span>
+</div>
+<div class="flex flex-wrap gap-2 items-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 text-xs font-semibold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-[14px]">directions_bus</span>
+                            2045
+                        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-600">
+<span class="material-symbols-outlined text-[14px]">sell</span>
+                            ABC-1234
+                        </span>
+<span class="ml-auto text-xs text-slate-400">Em horário</span>
+</div>
+</article>
+<article class="bg-surface-light dark:bg-surface-dark rounded-xl p-4 shadow-subtle border border-slate-100 dark:border-slate-800 hover:shadow-card transition-shadow cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-cover bg-center ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of a male bus driver looking serious" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuArYgW_Sgdjkty_H4xoXfSjW3hL5k9sUpb4XdzeJ1bYRYZRdXnM8BUwpnBqaCrKDut1MV_EfQcUppzbklY4XvS0x_DohsylQuahg4VA9lCIDstmIMX6MZ8ssi60Xs-Z5sZGCNROl_5kNPluZjy7iyaHGtTdnACHyRLVhHFqx080SEwWBYN9JwD3yjk-Gy8_UcUTkkPfr2oEk3AHwduGId4Z6flj5siK1GqdcovxpPbUu6YydIiAgQRUddu_GbLzTBUSn33Prhy6LbA');"></div>
+<div>
+<h4 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Roberto Mendes</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-slate-400 text-[16px]">id_card</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">ID: 3021</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-lg font-bold text-primary">13:15</span>
+<span class="text-xs text-slate-400">Chegada</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mb-3 text-sm text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/50 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">location_on</span>
+<span class="font-medium truncate">Garagem Norte</span>
+</div>
+<div class="flex flex-wrap gap-2 items-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 text-xs font-semibold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-[14px]">directions_bus</span>
+                            3012
+                        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-600">
+<span class="material-symbols-outlined text-[14px]">sell</span>
+                            XYZ-9876
+                        </span>
+<span class="ml-auto text-xs text-orange-500 font-medium">Atraso 5m</span>
+</div>
+</article>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between mb-3 px-1 mt-2">
+<h3 class="text-sm font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Ontem, 23 Out</h3>
+<span class="text-xs bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 px-2 py-1 rounded-md font-medium">2 Viagens</span>
+</div>
+<div class="space-y-3">
+<article class="bg-surface-light dark:bg-surface-dark rounded-xl p-4 shadow-subtle border border-slate-100 dark:border-slate-800 hover:shadow-card transition-shadow cursor-pointer opacity-90">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-cover bg-center ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of a female bus driver smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAV2bHRyF4VmuinReToplrnXKlM4bHDqZ75D6-IMTH8YowcqEC58rCR827M2_rRpKYH7a5QX9q2x3LVym_sx_U0eshD74mm429fTVTd273H_G19KXts8MqTBBggREO8-CohOIaYOXxFih2tD1LugoO98Z61lqxOuPwMmZd49_wH-G5P4Gne3HsOtcnwLBen8G9C_Grpt2G_Kpxy13D1UiljUK45Z4rn6PWUL6wSJTgc3R31g0V_XspijSFC_nuiwljmxAnIT6cVuKo');"></div>
+<div>
+<h4 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Ana Souza</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-slate-400 text-[16px]">id_card</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">ID: 1104</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">18:45</span>
+<span class="text-xs text-slate-400">Chegada</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mb-3 text-sm text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/50 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">location_on</span>
+<span class="font-medium truncate">Rodoviária Nova</span>
+</div>
+<div class="flex flex-wrap gap-2 items-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 text-xs font-semibold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-[14px]">directions_bus</span>
+                            1050
+                        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-600">
+<span class="material-symbols-outlined text-[14px]">sell</span>
+                            JKL-4567
+                        </span>
+<span class="ml-auto text-xs text-slate-400">Finalizado</span>
+</div>
+</article>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full bg-surface-light dark:bg-surface-dark border-t border-slate-200 dark:border-slate-800 pb-safe z-30">
+<div class="flex justify-around items-center h-16 max-w-lg mx-auto">
+<button class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-primary transition-colors gap-1">
+<span class="material-symbols-outlined" style="font-size: 24px;">home</span>
+<span class="text-[10px] font-medium">Início</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-primary gap-1 relative">
+<span class="material-symbols-outlined fill-current" style="font-size: 24px;">description</span>
+<span class="text-[10px] font-medium">Relatórios</span>
+<span class="absolute top-3 right-8 w-2 h-2 bg-red-500 rounded-full"></span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-primary transition-colors gap-1">
+<span class="material-symbols-outlined" style="font-size: 24px;">map</span>
+<span class="text-[10px] font-medium">Mapa</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-primary transition-colors gap-1">
+<span class="material-symbols-outlined" style="font-size: 24px;">settings</span>
+<span class="text-[10px] font-medium">Ajustes</span>
+</button>
+</div>
+</nav>
+<div class="h-6 w-full"></div>
+</body></html>

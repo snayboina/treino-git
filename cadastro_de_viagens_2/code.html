@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TopBus - Captura de Foto</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3B82F6", 
+              "primary-dark": "#2563eb",
+              "background-light": "#f8f9fc",
+              "background-dark": "#101722",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b",
+              "border-light": "#e2e8f0",
+              "border-dark": "#334155",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>::-webkit-scrollbar {
+    width: 0;
+    background: transparent
+    }
+.form-checkbox:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC7Ab_RdoQGkcczpKFc2HMn0rrywczB6Clq5NbrhAUUePuncpScbc9Z3LZP4HsaZVFZ_2MB4yw50i6tUxxsEwxZOOtpWqTPXOB35Z_fJI5cowsR5j2LX6bnGpIEa2tVa01iQd-3vzIVvgQh4fzNs0lTOr-YwsR1f9Q9IhrWYBXFAqHyD_lPx9nGt_AKdrGWfmwgFWXdGFO8efhCC7QJy32RgO6VzzaJvnoPQ79sCXyCe6FdXw-JRGsBYShc-ZGtePwHuLEYXT7VsQ8)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+<div class="relative flex flex-col h-full min-h-screen max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<header class="sticky top-0 z-20 bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-md border-b border-border-light dark:border-border-dark px-4 py-3 flex items-center justify-between transition-colors">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-primary uppercase tracking-wider">TopBus</span>
+<h1 class="text-lg font-bold leading-tight text-slate-900 dark:text-white">Análise de Foto</h1>
+</div>
+</div>
+<button class="relative p-2 -mr-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px]">help</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto p-4 pb-24">
+<div class="mb-6">
+<h2 class="text-sm font-medium text-slate-500 dark:text-slate-400">Registro Visual</h2>
+<p class="text-xs text-slate-400 dark:text-slate-500">Capture evidências do veículo ou placa para envio.</p>
+</div>
+<form class="flex flex-col gap-5" onsubmit="event.preventDefault()">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Veículo / Placa</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">directions_bus</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm uppercase" placeholder="ABC-1234" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Captura de Imagem</label>
+<div class="w-full aspect-[4/3] rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 flex flex-col items-center justify-center gap-3 transition-colors hover:bg-slate-200/50 dark:hover:bg-slate-800 relative overflow-hidden group">
+<div class="flex flex-col items-center gap-2 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-[48px]">no_photography</span>
+<span class="text-sm font-medium">Nenhuma foto capturada</span>
+</div>
+</div>
+<button class="w-full h-12 mt-2 bg-surface-light dark:bg-surface-dark hover:bg-slate-50 dark:hover:bg-slate-800 border border-border-light dark:border-border-dark text-slate-700 dark:text-slate-200 font-medium rounded-xl shadow-sm active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">photo_camera</span>
+        Tirar Foto
+    </button>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Observações (Opcional)</label>
+<textarea class="w-full h-24 p-3 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm resize-none" placeholder="Descreva brevemente o motivo da análise..."></textarea>
+</div>
+</form>
+</main>
+<div class="absolute bottom-0 left-0 w-full bg-surface-light/80 dark:bg-surface-dark/95 backdrop-blur-md border-t border-border-light dark:border-border-dark p-4 z-10">
+<button class="w-full h-14 bg-primary hover:bg-primary-dark text-white font-medium rounded-xl shadow-lg shadow-blue-500/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">send</span>
+    Enviar para Análise
+</button>
+</div>
+</div>
+<div style="display: none;">
+</div>
+
+</body></html>

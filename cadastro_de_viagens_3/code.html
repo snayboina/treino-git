@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TopBus - Cadastro de Viagens</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3c83f6",
+              "primary-dark": "#2563eb",
+              "background-light": "#f8f9fc",
+              "background-dark": "#101722",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b",
+              "border-light": "#e2e8f0",
+              "border-dark": "#334155",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>::-webkit-scrollbar {
+    width: 0;
+    background: transparent
+    }
+.form-checkbox:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDmArtJUlWhmBKEG11Y7CZH1z2uHm3QMonZDR9Jg_QtL27CkKMsFXDFpQV9hM2CsWTuENnaFhd4miyTxuz34TWPZyseIdegEpHGUtbiuD0-chIMHWe-6ktVXj0jgdGHwD82x7WCXcr3DPMaMPbhvqkq2BNYPxmriITvsScq2cxhQ_OG_qrqrMtwfRGyGBSoixBCLhFgjsB2Q6a5CWWO2NqZVHbwGgfxCnbn1sryL-Jcq4jfm7FrD7M6ri7ZkyWBxmafzE3Eu9VgUDY)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+<div class="relative flex flex-col h-full min-h-screen max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<header class="sticky top-0 z-20 bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-md border-b border-border-light dark:border-border-dark px-4 py-3 flex items-center justify-between transition-colors">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-primary uppercase tracking-wider">TopBus</span>
+<h1 class="text-lg font-bold leading-tight text-slate-900 dark:text-white">Cadastro de Viagens</h1>
+</div>
+</div>
+<button class="relative p-2 -mr-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full border border-white dark:border-surface-dark"></span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto p-4 pb-24 relative">
+<div class="mb-6">
+<h2 class="text-sm font-medium text-slate-500 dark:text-slate-400">Nova Viagem</h2>
+<p class="text-xs text-slate-400 dark:text-slate-500">Preencha os dados abaixo para iniciar o registro.</p>
+</div>
+<form class="flex flex-col gap-5">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Nome do Motorista</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm" placeholder="Ex: João da Silva" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Placa</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">directions_bus</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm uppercase transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm" placeholder="ABC-1234" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Nº do Ônibus</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">pin</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm" placeholder="Ex: 1050" type="number"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Rota</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">alt_route</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm" placeholder="Ex: Centro - Aeroporto" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Dia da Semana</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</span>
+<select class="w-full h-12 pl-10 pr-10 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm text-slate-900 dark:text-white transition-all appearance-none shadow-sm cursor-pointer">
+<option class="text-slate-400" disabled="" selected="" value="">Selecione o dia</option>
+<option value="segunda">Segunda-feira</option>
+<option value="terca">Terça-feira</option>
+<option value="quarta">Quarta-feira</option>
+<option value="quinta">Quinta-feira</option>
+<option value="sexta">Sexta-feira</option>
+<option value="sabado">Sábado</option>
+<option value="domingo">Domingo</option>
+</select>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</span>
+</div>
+</div>
+<div class="grid grid-cols-5 gap-4">
+<div class="col-span-3 flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Data Chegada</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">event</span>
+</span>
+<input class="w-full h-12 pl-10 pr-2 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all text-slate-500 dark:text-slate-400 shadow-sm" type="date"/>
+</div>
+</div>
+<div class="col-span-2 flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Hora</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</span>
+<input class="w-full h-12 pl-10 pr-2 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all text-slate-500 dark:text-slate-400 shadow-sm" type="time"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Localização</label>
+<div class="relative group">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">place</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary text-sm transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 shadow-sm" placeholder="Ex: Garagem Central" type="text"/>
+</div>
+</div>
+<div class="h-px w-full bg-border-light dark:bg-border-dark my-2"></div>
+<div class="flex items-center justify-between bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark p-4 rounded-xl shadow-sm">
+<div class="flex items-start gap-3">
+<div class="p-2 bg-blue-100 dark:bg-blue-900/30 rounded-lg text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">my_location</span>
+</div>
+<div class="flex flex-col">
+<p class="text-sm font-medium text-slate-900 dark:text-white">Localização Atual</p>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Salvar coordenadas GPS do ponto de chegada</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/30 dark:peer-focus:ring-primary/30 rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</form>
+<button class="fixed bottom-24 right-4 z-50 flex items-center justify-center w-14 h-14 bg-primary hover:bg-primary-dark text-white rounded-2xl shadow-lg shadow-blue-500/30 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</main>
+<div class="absolute bottom-0 left-0 w-full bg-surface-light/80 dark:bg-surface-dark/95 backdrop-blur-md border-t border-border-light dark:border-border-dark p-4 z-10">
+<button class="w-full h-14 bg-primary hover:bg-primary-dark text-white font-medium rounded-xl shadow-lg shadow-blue-500/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">save</span>
+                Salvar Viagem
+            </button>
+</div>
+</div>
+<div style="display: none;">
+</div>
+</body></html>

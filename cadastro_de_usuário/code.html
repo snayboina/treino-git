@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TopBus - Cadastro</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c83f6",
+                        "background-light": "#f8f9fc",
+                        "background-dark": "#101722",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom styles for interactions */
+        .btn-scale {
+            transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-scale:active {
+            transform: scale(0.95);
+        }
+        .btn-scale:hover {
+            transform: scale(1.02);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131c] dark:text-white font-display antialiased selection:bg-primary/30">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-sm bg-white dark:bg-background-dark">
+<!-- Header -->
+<div class="sticky top-0 z-10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 pb-2 flex items-center justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="text-[#0d131c] dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-[#0d131c] dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">TopBus</h2>
+</div>
+<div class="flex-1 flex flex-col px-6 pt-6">
+<!-- Hero / Title Section -->
+<div class="mb-6">
+<div class="flex items-center gap-3 mb-4">
+<div class="size-10 rounded-xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">directions_bus</span>
+</div>
+</div>
+<h1 class="text-[#0d131c] dark:text-white tracking-tight text-3xl font-bold leading-tight mb-2">Crie sua conta</h1>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-relaxed">
+                    Insira seus dados para começar a controlar sua frota de forma simples e eficiente.
+                </p>
+</div>
+<!-- Form -->
+<form class="flex flex-col gap-5 w-full" onsubmit="event.preventDefault()">
+<!-- Nome (Added for completeness in registration) -->
+<div class="flex flex-col gap-2">
+<label class="text-[#0d131c] dark:text-white text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70" for="name">
+                        Nome completo
+                    </label>
+<div class="relative">
+<input class="flex h-12 w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-50 text-[#0d131c] dark:text-white transition-all" id="name" placeholder="Ex: João Silva"/>
+</div>
+</div>
+<!-- Email Input -->
+<div class="flex flex-col gap-2">
+<label class="text-[#0d131c] dark:text-white text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70" for="email">
+                        Email
+                    </label>
+<div class="relative">
+<input class="flex h-12 w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-50 text-[#0d131c] dark:text-white transition-all" id="email" placeholder="seu@email.com" type="email"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-gray-400 pointer-events-none text-[20px]">mail</span>
+</div>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-2">
+<label class="text-[#0d131c] dark:text-white text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70" for="password">
+                        Senha
+                    </label>
+<div class="relative">
+<input class="flex h-12 w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-50 pr-10 text-[#0d131c] dark:text-white transition-all" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-0 top-0 h-full px-3 py-2 hover:bg-transparent text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Mínimo de 8 caracteres</p>
+</div>
+<!-- Terms -->
+<div class="flex items-start space-x-2 py-2">
+<input class="mt-1 h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" id="terms" type="checkbox"/>
+<label class="text-sm text-gray-500 dark:text-gray-400 leading-tight" for="terms">
+                        Eu concordo com os <a class="text-primary hover:underline font-medium" href="#">Termos de Serviço</a> e a <a class="text-primary hover:underline font-medium" href="#">Política de Privacidade</a>.
+                    </label>
+</div>
+<!-- Submit Button -->
+<div class="mt-2">
+<button class="w-full h-12 bg-primary hover:bg-blue-600 text-white font-semibold rounded-lg shadow-sm shadow-blue-500/20 btn-scale flex items-center justify-center gap-2 text-base">
+<span>Cadastrar</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</form>
+<!-- Social Login Divider -->
+<div class="relative my-8">
+<div class="absolute inset-0 flex items-center">
+<span class="w-full border-t border-gray-200 dark:border-gray-700"></span>
+</div>
+<div class="relative flex justify-center text-xs uppercase">
+<span class="bg-white dark:bg-background-dark px-2 text-gray-400 font-medium">Ou continue com</span>
+</div>
+</div>
+<!-- Social Buttons -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<img alt="Google Logo" class="w-5 h-5" data-alt="Google G colorful logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTftlvpcID2uljyqShfiDODz_X27TaRKdnAwWoXzmiHABnOjdQWhjfMB_YIqgyHLMy_9He50-e5s9e_xeBZtBd3ln7TQE3ptVyB8M1dj7fPN_D1ZzRoUiLZl5ZjdH-4so6q8-gDDhzHMhdJzkBw4zF7u6t-K9qKF8onmjLbKx1e2vpb8m1ULVuk_7lwExdbMXT6GbmCluru0TWOBpwSf-XQGwHWMz-a_BBExU_rTJKm7Z7xGRPqMpAUpp0lfw-Dyz_m5oFL7ZYhRs"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-black dark:text-white text-[22px]">ios</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Apple</span>
+</button>
+</div>
+</div>
+<!-- Footer -->
+<div class="mt-auto py-6 text-center border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-background-dark">
+<p class="text-sm text-gray-500 dark:text-gray-400">
+                Já possui uma conta? 
+                <a class="text-primary font-semibold hover:underline ml-1" href="#">Entrar</a>
+</p>
+</div>
+</div>
+</body></html>
